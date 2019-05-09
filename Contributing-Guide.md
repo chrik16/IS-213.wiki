@@ -1,3 +1,4 @@
+### [Home](https://github.com/N0RdmannFraN0Rge/IS-213/wiki) | [Installation guide](https://github.com/N0RdmannFraN0Rge/IS-213/wiki/Installation-Guide) | [Contributing guide](https://github.com/N0RdmannFraN0Rge/IS-213/wiki/Contributing-Guide)
 
 This part of the document describes how to contribute to this project and what standards should be followed. Changes or suggestions should be uploaded to their respective branch and will be evaluated before being implemented.
 
