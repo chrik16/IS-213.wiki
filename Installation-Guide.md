@@ -1,4 +1,3 @@
-# Installation Instructions
 
 This is a document that describes how to install the different programs for contributing and how to download the code to be able to run OpenFB.
 
