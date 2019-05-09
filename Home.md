@@ -1,3 +1,3 @@
-Welcome to the IS-213 wiki!
+Welcome to the OpenFB wiki!
 
-Here you can find both the Installation guide and the contributing guide. 
+Here you can find both the Installation guide and the Contributing guide. 
