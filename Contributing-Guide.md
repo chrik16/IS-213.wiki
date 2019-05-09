@@ -1,4 +1,3 @@
-## Contributing
 
 This part of the document describes how to contribute to this project and what standards should be followed. Changes or suggestions should be uploaded to their respective branch and will be evaluated before being implemented.
 
